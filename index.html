@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>사진찍는 척</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="첫 장">사진찍는 척</a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#home">첫 장</a>
+        <a href="#selected">파편</a>
+        <a href="#work">연작</a>
+        <a href="#projects">장편</a>
+        <a href="#about">소개</a>
+        <a href="#contact">연락</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <section id="home" class="home">
+        <figure class="home-image" id="homeImage"></figure>
+      </section>
+
+      <section class="section" id="selected">
+        <h2 class="section-title">파편</h2>
+        <div class="selected-grid" id="selectedGrid"></div>
+      </section>
+
+      <section class="section" id="work">
+        <h2 class="section-title">연작</h2>
+        <p class="series-line" id="seriesLine"></p>
+        <div class="series-details" id="seriesDetails"></div>
+      </section>
+
+      <section class="section" id="projects">
+        <h2 class="section-title">장편</h2>
+        <div class="project-list" id="projectList"></div>
+      </section>
+
+      <section class="section" id="about">
+        <h2 class="section-title">소개</h2>
+        <p class="about-copy" id="aboutCopy"></p>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <p>Copyright © 사진찍는 척</p>
+      <div>
+        <a href="mailto:hello@greenframe.studio">이메일</a>
+        <a href="#">인스타그램</a>
+      </div>
+    </footer>
+
+    <div class="lightbox" aria-hidden="true" role="dialog" aria-label="확대된 사진">
+      <button class="lightbox-close" type="button" aria-label="확대된 사진 닫기">×</button>
+      <figure class="lightbox-content">
+        <img src="" alt="" id="lightboxImage" />
+      </figure>
+    </div>
+
+    <script src="data/portfolio-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
